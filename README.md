@@ -98,14 +98,6 @@ Password contained `@` symbol (`Wanewa@12`), which is a reserved character in UR
 **Solution:**
 URL-encoded the password:
 
-```properties
-# Before (BROKEN)
-MONGO_URI=mongodb+srv://waneexw:Wanewa@12@cluster.mongodb.net/studentdb
-
-# After (WORKING)
-MONGO_URI=mongodb+srv://waneexw:Wanewa%4012@cluster.mongodb.net/studentdb
-```
-
 **Alternative Solution:**
 Change password to avoid special characters entirely in MongoDB Atlas.
 
